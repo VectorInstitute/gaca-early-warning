@@ -1263,7 +1263,7 @@ requires-dist = [
     { name = "pillow", specifier = ">=12.2.0" },
     { name = "polars", specifier = ">=1.35.0" },
     { name = "pyarrow", specifier = ">=18.1.0" },
-    { name = "pyasn1", specifier = ">=0.6.2" },
+    { name = "pyasn1", specifier = ">=0.6.4" },
     { name = "pydantic", specifier = ">=2.10.5" },
     { name = "pydantic-settings", specifier = ">=2.14.2" },
     { name = "pygments", specifier = ">=2.20.0" },
